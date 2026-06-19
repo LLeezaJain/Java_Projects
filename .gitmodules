@@ -1,0 +1,9 @@
+[submodule "spring-boot-task-manager"]
+	path = spring-boot-task-manager
+	url = https://github.com/LLeezaJain/spring-boot-task-manager
+[submodule "LRU-cache-java"]
+	path = LRU-cache-java
+	url = https://github.com/LLeezaJain/LRU-cache-java
+[submodule "Multithreaded-banking-system"]
+	path = Multithreaded-banking-system
+	url = https://github.com/LLeezaJain/Multithreaded-banking-system
